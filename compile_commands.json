@@ -1,0 +1,206 @@
+[
+  {
+    "file": "src/core/ipv4.c",
+    "arguments": [
+      "clang",
+      "src/core/ipv4.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "src/core/arp.c",
+    "arguments": [
+      "clang",
+      "src/core/arp.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "src/core/eth.c",
+    "arguments": [
+      "clang",
+      "src/core/eth.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "src/core/net_device.c",
+    "arguments": [
+      "clang",
+      "src/core/net_device.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "src/lib/sv.c",
+    "arguments": [
+      "clang",
+      "src/lib/sv.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "src/lib/logger.c",
+    "arguments": [
+      "clang",
+      "src/lib/logger.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "src/lib/parena.c",
+    "arguments": [
+      "clang",
+      "src/lib/parena.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "src/lib/epoll_event.c",
+    "arguments": [
+      "clang",
+      "src/lib/epoll_event.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "src/lib/ht.c",
+    "arguments": [
+      "clang",
+      "src/lib/ht.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "src/lib/pbuffer.c",
+    "arguments": [
+      "clang",
+      "src/lib/pbuffer.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "test/frame/test_frame.c",
+    "arguments": [
+      "clang",
+      "test/frame/test_frame.c",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  },
+  {
+    "file": "test/test_eth.c",
+    "arguments": [
+      "clang",
+      "-std=c23",
+      "-O3",
+      "-Wall",
+      "-Wextra",
+      "-Isrc",
+      "-Itest",
+      "test/test_eth.c",
+      "-o",
+      "build/main"
+    ],
+    "directory": "/home/ping/workspace/TcpToy",
+    "output": "build/main"
+  }
+]

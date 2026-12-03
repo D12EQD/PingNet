@@ -1,0 +1,30 @@
+If:
+  PathMatch: [.*\.c, .*\.h]
+
+CompileFlags:
+  Compiler: clang
+  Add:
+    - -x
+    - c
+    - -std=c23
+    - -Isrc
+    - -Wall
+    - -Wextra
+  Remove:
+    - -c
+    - -o
+    - -g3
+    - -O2
+
+# Diagnostics:
+#   Suppress: '*'
+Diagnostics:
+  UnusedIncludes: None
+  MissingIncludes: None
+
+Index:
+  Background: Build
+
+InlayHints:
+  ParameterNames: No
+  Designators: No
